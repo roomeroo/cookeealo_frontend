@@ -1,0 +1,13 @@
+.emoji {
+  position: absolute;
+  top: -50px;
+  animation: fall linear infinite;
+  user-select: none;
+  pointer-events: none;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh);
+  }
+}
